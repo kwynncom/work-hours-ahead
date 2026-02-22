@@ -1,0 +1,13 @@
+I uploaded the subtrees manually to the grok.com Projects feature.  
+Then I gave it the filetree.txt, which seemed to work.
+
+*********
+Can you make sense of my uploads?
+
+[The short answer seems to be "yes."]
+
+*************
+
+I want to add a row that is the sum of the days ahead and hours ahead. The other columns are not relevant to this. Can you "see" / show me the code for this easily, or should we rework some stuff first?
+
+
