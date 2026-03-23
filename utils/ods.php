@@ -8,6 +8,7 @@ class getHoursSACl implements hoursIntf {
     
 
     const minFSize = 12;
+    const filePath = self::PRIVATEdir;
 
     private readonly object $lo;
     public  readonly array  $odat;

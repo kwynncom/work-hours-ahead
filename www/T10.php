@@ -24,7 +24,7 @@
             $sum_hours += $r['hours'];
         ?>
             <tr>
-                <td><?php echo(substr($r['project'], 0, 3)); ?></td>
+                <td><?php echo(kw_hours_privateProjectName($r['project'])); ?></td>
                 <td style='text-align: center; '><?php echo(sprintf('%0.1f', $r['days'])); ?></td>
                 <td style='text-align: center; '><?php echo(sprintf('%0.1f', $r['hours'])); ?></td>
                 <td><?php 
@@ -40,17 +40,22 @@
             </tr>
         <?php } ?>
 
-        <!-- === Totals row === -->
-        <tr style="font-weight: bold; background-color: #e0f0ff;">
-            <td>Total</td>
-            <td style='text-align: center; '><?php echo sprintf('%0.1f', $sum_days);  ?></td>
-            <td style='text-align: center; '><?php echo sprintf('%0.1f', $sum_hours); ?></td>
-            <td>—</td>
-            <?php if ($showD) { ?> 
-                <td>—</td>
-                <td>—</td>
-            <?php } ?>
-            <td>—</td>
-        </tr>
+
+	<?php if (count($a) > 1) { ?>
+
+	    <!-- === Totals row === -->
+	    <tr style="font-weight: bold; background-color: #e0f0ff;">
+		<td>Total</td>
+		<td style='text-align: center; '><?php echo sprintf('%0.1f', $sum_days);  ?></td>
+		<td style='text-align: center; '><?php echo sprintf('%0.1f', $sum_hours); ?></td>
+		<td>—</td>
+		<?php if ($showD) { ?> 
+		    <td>—</td>
+		    <td>—</td>
+		<?php } ?>
+		<td>—</td>
+	    </tr>
+
+	<?php } ?>
     </tbody>
 </table>
